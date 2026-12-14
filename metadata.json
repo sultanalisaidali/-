@@ -1,0 +1,6 @@
+{
+  "name": "Saidi Ali — Watamu Private Driver & Coastal Transfers",
+  "description": "Book fixed-fare airport transfers, coastal day trips, Tsavo East safaris, and private chauffeur charters across Watamu, Malindi, Kilifi, and Mombasa.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
